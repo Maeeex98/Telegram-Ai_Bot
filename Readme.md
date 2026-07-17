@@ -3,26 +3,29 @@ A Telegram bot powered by AI.
 
 Open source for those who want such a project.
 
-To set this up, you need to install Pip:
+To set this up, you need to install Pip and python:
 
 ## For Windows:
 
-Open your browser, search for "Download Pip", and download the executable (exe) file from the first website.
+Open your browser, search for "Download python", and download the executable (exe) file from the first website.
 
 ## For Linux (3 methods):
 ### Arch:
+It should be installed anyway, but:
 ```bash
-sudo pacman -S pip
+sudo pacman -S python
 ```
 ---
 ### Fedora:
+It should be installed anyway, but:
 ```bash
-sudo dnf install pip
+sudo dnf install python
 ```
 ---
 ### Debian ( ubuntu ):
+It should be installed anyway, but:
 ```bash
-sudo apt install pip
+sudo apt install python
 ```
 
 ## Then, in the terminal, run these commands:
