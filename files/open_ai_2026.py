@@ -15,15 +15,16 @@ if TOKEN == "You're TOKEN" or LOG_CHAT_ID == "You're id": # remove before use
     match (TOKEN, LOG_CHAT_ID):
         case ("You're TOKEN", "You're id"):
             print("Edit TOKEN and LOG_CHAT_ID before run.")
-            os.exit(78)
+            sys.exit(78)
         case (_, "You're id"):
             print("Edit LOG_CHAT_ID before run.")
-            os.exit(78)
+            sys.exit(78)
         case ("You're TOKEN", _):
             print("Edit TOKEN before run.")
-            os.exit(78)
+            sys.exit(78)
 if is_not_edit == 1: # and this
     print("Edit code of this program before use")
+    sys.exit(78)
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
