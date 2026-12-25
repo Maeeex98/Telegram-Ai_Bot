@@ -7,7 +7,9 @@ To set this up, you need to install Pip and python:
 
 ## For Windows:
 
-Open your browser, search for "Download python", and download the executable (exe) file from the first website.
+Open your browser, search for "Download python", and download the executable (exe) file from the first website. ( DO NOT SEARCH IN "Yandex", THEY THROW ADVERTISING TO THE SCAM )
+
+If you not riscky, here is *[link]{https://www.python.org/downloads/}*
 
 ## For Linux (3 methods):
 ### Arch:
