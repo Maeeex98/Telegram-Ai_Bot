@@ -4,10 +4,12 @@ A Telegram bot powered by AI.
 Open source for those who want such a project.
 
 To set this up, you need to install Pip and python:
+> [!WARNING]
+>DO NOT SEARCH IN "Yandex", THEY THROW ADVERTISING TO THE SCAM
 
 ## For Windows:
 
-Open your browser, search for "Download python", and download the executable (exe) file from the first website. ( DO NOT SEARCH IN "Yandex", THEY THROW ADVERTISING TO THE SCAM )
+Open your browser, search for "Download python", and download the executable (exe) file from the first website.
 
 If you not riscky, here is *[link](https://www.python.org/downloads/)*
 
