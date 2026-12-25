@@ -8,17 +8,27 @@ os.system("ollama create my_llama3 -f \"<<You're file>>\"")
 
 TOKEN = "You're TOKEN"
 LOG_CHAT_ID = "You're id"
-bot = Bot(token=TOKEN)
-dp = Dispatcher()
+is_not_edit = 0
 
 if TOKEN == "You're TOKEN" or LOG_CHAT_ID == "You're id": # remove before use
+    is_not_edit = 1
     match (TOKEN, LOG_CHAT_ID):
         case ("You're TOKEN", "You're id"):
             print("Edit TOKEN and LOG_CHAT_ID before run.")
+            os.exit(78)
         case (_, "You're id"):
             print("Edit LOG_CHAT_ID before run.")
+            os.exit(78)
         case ("You're TOKEN", _):
             print("Edit TOKEN before run.")
+            os.exit(78)
+if is_not_edit == 1: # and this
+    print("Edit code of this program before use")
+
+bot = Bot(token=TOKEN)
+dp = Dispatcher()
+
+    
     
 dialog_history = {}
 
