@@ -1,3 +1,5 @@
+# if you copy this file in 2026-2027, this is 2025 script. 
+
 from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 import asyncio
