@@ -2,6 +2,7 @@ from aiogram import Bot, Dispatcher, types
 from aiogram.filters import Command
 import asyncio
 import ollama
+import sys
 import os
 
 os.system("ollama create my_llama3 -f \"<<You're file>>\"")
