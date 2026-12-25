@@ -34,11 +34,37 @@ sudo apt install python
 
 ## Then, in the terminal, run these commands:
 
+### Linux ( any distribute ):
+```bash
+git clone https://github.com/Maeeex98/Telegram-Ai_Bot/.git
+```
+```bash
+cd ./Telegram-Ai_Bot
+```
 ```pip
 pip install ollama
 ```
 ```pip
 pip install aiogram
+```
+```bash
+python run ./files/open_ai_2026.py
+```
+### Windows:
+```bash
+git clone https://github.com/Maeeex98/Telegram-Ai_Bot/.git
+```
+```bash
+cd ./Telegram-Ai_Bot
+```
+```pip
+pip install ollama
+```
+```pip
+pip install aiogram
+```
+```bash
+python run ./files/open_ai_2026.py
 ```
 
 # Work this bot:
